@@ -22,16 +22,6 @@ This project explores student learning data from the ASSISTments Skill Builder d
 
 ---
 
-## How to Use
-
-1. Open the notebook in **Google Colab**.  
-2. Upload the dataset if needed.  
-3. Run the notebook to:
-   - Train the mastery model
-   - Generate next-step skill recommendations
-   - Produce visualizations of learning patterns
-
----
 
 ## What’s Included
 
